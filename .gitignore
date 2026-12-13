@@ -1,0 +1,15 @@
+# Keep all participant-level source data, derivatives, and output files private.
+# The release is an explicit allow-list; new files need deliberate review.
+/*
+!/.gitignore
+!/README.md
+!/RELEASE_NOTES.md
+!/requirements.txt
+!/code/
+/code/*
+!/code/*.py
+!/aggregate_results/
+/aggregate_results/*
+!/aggregate_results/*_summary.csv
+!/aggregate_results/central_alpha_primary_and_sensitivities.csv
+!/aggregate_results/versions.json
